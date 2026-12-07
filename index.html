@@ -257,6 +257,30 @@ section{padding:clamp(60px,7vw,96px) 0}
 .fc-link:hover{color:var(--gold);border-color:rgba(232,201,160,.45)}
 .fc-link svg{width:14px;height:14px;color:var(--gold);flex-shrink:0}
 
+/* ===== SELO MEC / CARGA HORÁRIA ===== */
+.selo-mec{display:inline-flex;align-items:center;gap:13px;padding:12px 20px 12px 14px;border-radius:16px;background:linear-gradient(135deg,rgba(232,201,160,.14),rgba(232,201,160,.03));border:1px solid rgba(232,201,160,.42);box-shadow:0 0 30px rgba(232,201,160,.08);width:fit-content}
+.selo-mec .sm-ic{flex-shrink:0;width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle,var(--gold),var(--gold-deep));box-shadow:0 0 18px rgba(232,201,160,.4)}
+.selo-mec .sm-ic svg{width:22px;height:22px;color:#1a0f06}
+.selo-mec .sm-tx{display:flex;flex-direction:column;line-height:1.25}
+.selo-mec .sm-tx b{font-family:var(--font-head);font-size:.92rem;font-weight:800;letter-spacing:-.2px;color:var(--gold)}
+.selo-mec .sm-tx span{font-size:.78rem;color:var(--gray-light)}
+/* selo compacto dentro do diploma */
+.dp-mec{display:flex;align-items:center;gap:9px;margin-top:12px;padding-top:12px;border-top:1px solid rgba(232,201,160,.22)}
+.dp-mec svg{width:17px;height:17px;color:var(--gold);flex-shrink:0}
+.dp-mec span{font-family:var(--font-head);font-size:.74rem;font-weight:700;letter-spacing:.4px;color:var(--gold)}
+
+/* ===== FAQ ===== */
+.faq{display:flex;flex-direction:column;gap:14px;max-width:860px;margin:0 auto}
+.faq-item{border-radius:18px;background:linear-gradient(135deg,rgba(255,255,255,.06),rgba(255,255,255,.018));border:1px solid rgba(255,255,255,.12);overflow:hidden;transition:border-color .3s var(--ease)}
+.faq-item:hover{border-color:rgba(232,201,160,.4)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:22px 26px;font-family:var(--font-head);font-size:clamp(.98rem,1.25vw,1.12rem);font-weight:700;letter-spacing:-.3px;color:var(--white)}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary .mais{flex-shrink:0;width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(232,201,160,.12);border:1px solid rgba(232,201,160,.35);transition:transform .3s var(--ease)}
+.faq-item summary .mais svg{width:14px;height:14px;color:var(--gold)}
+.faq-item[open] summary .mais{transform:rotate(45deg)}
+.faq-item .resp{padding:0 26px 24px;font-size:clamp(.88rem,1.05vw,.98rem);color:var(--gray-light);line-height:1.6;max-width:94%}
+.faq-item .resp b{color:var(--gold);font-weight:700}
+
 /* ===== BOTÃO FLUTUANTE DO WHATSAPP ===== */
 .wa-wrap{position:fixed;right:clamp(16px,2.2vw,26px);bottom:clamp(16px,2.2vw,26px);z-index:200;display:flex;align-items:flex-end;gap:12px}
 .wa-btn{position:relative;width:60px;height:60px;border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;color:#1a0f06;background:linear-gradient(135deg,var(--gold) 0%,var(--gold-deep) 100%);box-shadow:0 10px 30px rgba(0,0,0,.45),0 0 24px rgba(232,201,160,.4);transition:transform .25s var(--ease),box-shadow .3s var(--ease)}
@@ -369,7 +393,7 @@ section{padding:clamp(60px,7vw,96px) 0}
       <a class="logo" href="#">
         <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAbwAAAFwCAYAAADDms4QAAAACXBIWXMAAC4jAAAuIwF4pT92AAAE8WlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgMTAuMC1jMDAwIDI1LkcuZDIwZTQ2NiwgMjAyNS8xMi8wOC0yMDo1MDoyMSAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczpkYz0iaHR0cDovL3B1cmwub3JnL2RjL2VsZW1lbnRzLzEuMS8iIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0RXZ0PSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VFdmVudCMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIDI3LjcgKFdpbmRvd3MpIiB4bXA6Q3JlYXRlRGF0ZT0iMjAyNS0wOS0zMFQxNjoxNDo1OC0wMzowMCIgeG1wOk1vZGlmeURhdGU9IjIwMjYtMDYtMTFUMTE6NDg6NDAtMDM6MDAiIHhtcDpNZXRhZGF0YURhdGU9IjIwMjYtMDYtMTFUMTE6NDg6NDAtMDM6MDAiIGRjOmZvcm1hdD0iaW1hZ2UvcG5nIiBwaG90b3Nob3A6Q29sb3JNb2RlPSIzIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOjI4MmE3ZmY2LTJmNzctYTg0Ny1hNTlmLTJjMGU1ODExNWQwNSIgeG1wTU06RG9jdW1lbnRJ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EIg28BbbQptANzm7YjnD1mUr4zRJZ1V83hOtmbMfmzaXt6kK/upV1mz7AevLK7qkUJpfWt/nvA4fB+jrwPOovoBe8EH3MVvC5gs2wvDFgmH5UVsO6PaCz/WQpHfaUjn93LS5Q2BqhS8p9npbKihrUE+IXzz33TZhnxXP0XPDnPPf38a7SdKb6t6IPvB1O1NHdcvZQJWRiSkJabUht7Pamtvb4BQ/otFZsejpVjD6mraVv8dllBh7PjFPcIWcRX0fS6wovmbGxPl5BevTvrbtKi4ka1/4UZlb21SFzW3U5hh7vfMs1PxK6bda1ZX2eYFAz/VL4PlOc5o28xF4ANDHTZqySbt/rnsjAAD9q18Cb7FVXQcAYKADT9ak6acpAAAw0IHnbJ2tIhN/AQDo28CT1enzAzMAABjowPNOZQALACCGwPOTgw+2Sg8AAAxs4Mkm9B5b90YAAPpHvwZeq6TRl+veCABAf+jnwJPVQry47o0AADRfvween6JwmNUrBABgYAOvtTaXr7V5Sd0bAgBorkEIvFbo+ZGb59S9IQCAZhqUwGutb+YX2DxO0it1bwwAoFkGKfBazpX0VkkP170hAIDmGMTA826WtKWkC+reEABAMwxq4LVWjz5C0i6S7q17YwAA9RrkwGuZKmkLScdLerLujQEA1COGwPMWSvqWpPUkfUjSQ3VvEABgaMUSeO2Fp78paQNJu0u6lCLUABCH2AKvvULLtZIOlLSKpPdImiJpZt0bBgDojRE9etx+Ms+qtLQqtawjaVtJm0t6vaR1JY2TtJKkUTVvKwCgomHOuar3BQCgb8TapAkAiAyBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwCIAoEHAIgCgQcAiAKBBwBQDP4X9unLrKpjLl0AAAAASUVORK5CYII=" alt="Emergency Talks" class="logo-img" />
       </a>
-      <div class="badge-top"><i></i>Turma 01 · Vagas limitadas</div>
+      <div class="badge-top"><i></i>Turma 02 · Vagas limitadas</div>
     </nav>
   </div>
 </header>
@@ -384,7 +408,7 @@ section{padding:clamp(60px,7vw,96px) 0}
     <div class="hero-grid">
 
       <div class="hero-left">
-        <div class="kicker"><i></i>TEME Premium · Turma 01 · 2027</div>
+        <div class="kicker"><i></i>TEME Premium · Turma 02 · 2027</div>
         <h1>Preparação<br>para o TEME<br><span class="accent">+ Pós-graduação</span></h1>
         <p class="hero-sub">A jornada que te possibilita concluir uma <b>pós-graduação em Medicina de Emergência</b> enquanto se prepara para o <b>Título de Especialista (TEME)</b>. Um caminho, duas conquistas: o certificado e o título.</p>
         <div class="tags">
@@ -392,6 +416,10 @@ section{padding:clamp(60px,7vw,96px) 0}
           <span class="tag tag-glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>#TítuloDeEmergência</span>
           <span class="tag tag-glass"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>Encontros presenciais em São Paulo</span>
           <span class="tag tag-gold"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>+ Acesso a cursos online</span>
+        </div>
+        <div class="selo-mec">
+          <div class="sm-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12"/></svg></div>
+          <div class="sm-tx"><b>Pós-graduação reconhecida pelo MEC</b><span>360 horas de carga horária</span></div>
         </div>
         <div class="hero-ctas">
           <a class="btn btn-gold btn-lg" href="https://wa.me/5585991364591?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20do%20TEME%20Premium%202027%20e%20gostaria%20de%20saber%20mais%20sobre%20as%20vagas." target="_blank" rel="noopener">
@@ -418,7 +446,11 @@ section{padding:clamp(60px,7vw,96px) 0}
           <div class="dp-t">Certificado de</div>
           <div class="dp-h">Pós-graduação</div>
           <div class="dp-line"></div>
-          <div class="dp-sm">Exclusivo da modalidade TEME Premium · Turma 01 · 2027</div>
+          <div class="dp-sm">Exclusivo da modalidade TEME Premium · Turma 02 · 2027</div>
+          <div class="dp-mec">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 4v5c0 4.5-3 8.3-7 9-4-.7-7-4.5-7-9V7l7-4z"/></svg>
+            <span>Reconhecida pelo MEC · 360 horas</span>
+          </div>
         </div>
         </div>
       </div>
@@ -442,6 +474,10 @@ section{padding:clamp(60px,7vw,96px) 0}
         <div class="duo-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg></div>
         <h3>Certificado de Pós-graduação</h3>
         <p>Você conclui uma pós-graduação em Medicina de Emergência ao longo do percurso — um certificado que vai alavancar o seu currículo.</p>
+        <div class="selo-mec" style="margin-top:6px">
+          <div class="sm-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><path d="M12 3l7 4v5c0 4.5-3 8.3-7 9-4-.7-7-4.5-7-9V7l7-4z"/></svg></div>
+          <div class="sm-tx"><b>Reconhecida pelo MEC</b><span>Carga horária de 360 horas</span></div>
+        </div>
       </div>
       <div class="duo-card glass fade-up">
         <div class="duo-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
@@ -559,15 +595,15 @@ section{padding:clamp(60px,7vw,96px) 0}
       <div class="meet-list glass fade-up">
         <div class="ml-head">
           <h3>Calendário 2027</h3>
-          <span class="inc-badge">Turma 01</span>
+          <span class="inc-badge">Turma 02</span>
         </div>
         <p class="ml-sub">Sempre em fins de semana — de sexta a domingo.</p>
-        <div class="meet"><div class="mn">1</div><div class="mt">ResusTalks</div><div class="md">22 a 24 · jan</div></div>
-        <div class="meet"><div class="mn">2</div><div class="mt">Trauma e APH</div><div class="md">26 a 28 · fev</div></div>
-        <div class="meet"><div class="mn">3</div><div class="mt">Mapa do Choque + POCUS Cardio</div><div class="md">26 a 28 · mar</div></div>
-        <div class="meet"><div class="mn">4</div><div class="mt">The Big POCUS</div><div class="md">23 a 25 · abr</div></div>
-        <div class="meet"><div class="mn">5</div><div class="mt">MAVA + Procedimentos</div><div class="md">21 a 23 · mai</div></div>
-        <div class="meet"><div class="mn">6</div><div class="mt">eMePed Talks</div><div class="md">25 a 27 · jun</div></div>
+        <div class="meet"><div class="mn">1</div><div class="mt">The Big POCUS</div><div class="md">15 a 17 · jan</div></div>
+        <div class="meet"><div class="mn">2</div><div class="mt">ResusTalks</div><div class="md">19 a 21 · fev</div></div>
+        <div class="meet"><div class="mn">3</div><div class="mt">Mapa do Choque + POCUS Cardio</div><div class="md">12 a 14 · mar</div></div>
+        <div class="meet"><div class="mn">4</div><div class="mt">MAVA + Procedimentos</div><div class="md">16 a 18 · abr</div></div>
+        <div class="meet"><div class="mn">5</div><div class="mt">Trauma e APH</div><div class="md">14 a 16 · mai</div></div>
+        <div class="meet"><div class="mn">6</div><div class="mt">Emergências Pediátricas</div><div class="md">18 a 20 · jun</div></div>
         <div class="ml-note"><i></i>Vagas limitadas — as turmas têm capacidade reduzida nos encontros presenciais</div>
       </div>
       <div class="pres-col">
@@ -590,6 +626,44 @@ section{padding:clamp(60px,7vw,96px) 0}
 
 <hr class="divider">
 
+<!-- ===== PERGUNTAS FREQUENTES ===== -->
+<section id="duvidas">
+  <div class="container">
+    <div class="section-head fade-up">
+      <span class="eyebrow">Perguntas frequentes</span>
+      <h2>Ainda com <span class="accent">dúvidas?</span></h2>
+    </div>
+    <div class="faq">
+      <details class="faq-item fade-up" open>
+        <summary>A pós-graduação é reconhecida pelo MEC?
+          <span class="mais"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </summary>
+        <div class="resp">Sim. A pós-graduação em Medicina de Emergência do TEME Premium é <b>reconhecida pelo MEC</b> e tem <b>carga horária de 360 horas</b>, concluídas ao longo do mesmo percurso que prepara você para a prova de título.</div>
+      </details>
+      <details class="faq-item fade-up">
+        <summary>O que eu recebo ao final do programa?
+          <span class="mais"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </summary>
+        <div class="resp">Dois resultados: o <b>certificado de pós-graduação</b> em Medicina de Emergência, para somar ao seu currículo, e a <b>preparação completa para o TEME</b> — a prova de título da ABRAMEDE.</div>
+      </details>
+      <details class="faq-item fade-up">
+        <summary>Onde e quando acontecem os encontros presenciais?
+          <span class="mais"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </summary>
+        <div class="resp">São <b>6 encontros em São Paulo</b>, sempre de sexta a domingo, entre janeiro e junho de 2027 (as datas da Turma 02 estão logo acima). Sexta e sábado das 08:30 às 18:00, e domingo das 09:00 às 14:00, com simulado da prova teórica.</div>
+      </details>
+      <details class="faq-item fade-up">
+        <summary>Como faço para garantir a minha vaga?
+          <span class="mais"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+        </summary>
+        <div class="resp">A matrícula no Premium é feita <b>diretamente com a nossa central de atendimento</b>, que explica as condições e tira todas as suas dúvidas antes de qualquer decisão. As vagas são limitadas pela capacidade dos encontros presenciais.</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
 <!-- ===== URGÊNCIA ===== -->
 <section id="cta">
   <div class="container">
@@ -599,7 +673,7 @@ section{padding:clamp(60px,7vw,96px) 0}
         <p>As vagas do TEME Premium são limitadas pela capacidade dos encontros presenciais. Comece 2027 construindo o seu título — e termine com uma pós-graduação no currículo.</p>
         <div class="vagas-bar">
           <div class="vb-top">
-            <span>Vagas da Turma 01</span>
+            <span>Vagas da Turma 02</span>
             <b>87% preenchidas</b>
           </div>
           <div class="vb-track"><div class="vb-fill" data-pct="87"></div></div>
